@@ -1,6 +1,7 @@
 # APT Package Manager GUI
 
-![Screenshot der Anwendung](placeholder.png) <!-- Ersetze placeholder.png durch einen echten Screenshot deiner App! -->
+![Screenshot](<img width="1060" height="795" alt="image" src="https://github.com/user-attachments/assets/07d9baaf-c5fb-4ebc-acc5-46a8d6d11a01" />
+) <!-- Ersetze placeholder.png durch einen echten Screenshot deiner App! -->
 
 A user-friendly graphical interface for the APT package manager, built with Python and CustomTkinter. This tool allows you to easily search, install, remove, and update packages on Debian-based Linux systems like Ubuntu.
 
